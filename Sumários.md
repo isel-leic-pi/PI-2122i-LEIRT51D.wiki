@@ -1,5 +1,5 @@
 - [Aula 01 - Apresentação](#aula-01---apresentação)
-- [Aula 02 - Enquadramento da UC de PI. Linguagem Javascrip](#aula-02---enquadramento-da-uc-de-pi-linguagem-javascript)
+- [Aula 02 - Enquadramento da UC de PI. Linguagem JavaScript](#aula-02---enquadramento-da-uc-de-pi-linguagem-javascript)
 ---
 
 # Aula 01 - Apresentação
