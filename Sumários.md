@@ -61,7 +61,7 @@
       - Pode ser usada para acesso a propriedades cujo nome não é um identificador válido
       - Chamar um método com nome dado por uma expressão: `obj[exp]()`
   - Introspeção sobre objetos em Javascript  :
-    - Enumeração sobre nomes das propriedades  de um objeto – `for(lei key in objRef)`
+    - Enumeração sobre nomes das propriedades  de um objeto – `for(let key in objRef)`
 - Arrays
   - Arrays literais: [“elem1”, , “elem2”] -- a posição 1 fica com o elemento undefined
   - Crescem automaticamente, como List do Java ou .Net
