@@ -37,3 +37,38 @@
 - Evolução da tecnologia de servidor até ao **Node.Js**.
 - Standard de uma linguagem de script. **ECMA – 262**
 - Evolução histórica do Javascript desde o seu aparecimento em 1995 com o objetivo inicial de uma linguagem de scripting para o browser, até à versão EcmaScript 6
+
+---
+
+---
+
+- Análise das características da linguagem de programação Javascript como: dinâmica, funcional, untyped, e interpretada.
+
+- Scopes:
+  - `let` e `const` – variáveis que **NÃO** podem ser usadas fora do bloco em que foram declaradas. _Temporal Dead Zone_
+  - `var` - scope da função onde é declarada. Recomendação de **NÃO** usar.
+- Sistema de tipos EcmaScript edição 6: `Object` e **Primitivos** (todos os outros que não são `Object`)
+- Tipos Primitivos: `Undefined`, `Null`, `Boolean`, `Number`, `String`.
+- operador `typeof` e `instanceof`
+- Objetos
+  - Um **objeto** em JavaScript é um contentor de pares nome-valor!
+  - **Objeto Literal**: `{ prop1: valor1, prop: valor2, …}`
+  - **propriedades** são membros de um objeto que armazenam valores.
+  - Uma propriedade que armazena uma função é um **método**
+  - 2 sintaxes para acesso a propriedades:
+    - *Dot notation*: - `obj.propName`
+      - Apenas pode ser usada para acesso a propriedades com nomes que são identificadores válidos
+    - *Subscript notation*
+      - Aceder a uma **propriedade** com nome dado por uma expressão: `obj[exp]`
+      - Pode ser usada para acesso a propriedades cujo nome não é um identificador válido
+      - Chamar um método com nome dado por uma expressão: `obj[exp]()`
+  - Introspeção sobre objetos em Javascript  :
+    - Enumeração sobre nomes das propriedades  de um objeto – `for(var key in objRef)`
+- Arrays
+  - Arrays literais: [“elem1”, , “elem2”] -- a posição 1 fica com o elemento undefined
+  - Crescem automaticamente, como List do Java ou .Net
+  - Não são tipificados, logo são heterogéneos.
+  - Os elementos são obtidos por uma chave numérica, ou em string, tal como para as outras propriedades
+  - A principal diferença para os objetos é que têm uma propriedade length.
+---
+
