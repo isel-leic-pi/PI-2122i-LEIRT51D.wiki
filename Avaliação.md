@@ -12,7 +12,7 @@ Detalhe de cada componente da avaliação:
 
   * [T] **1 Teste** realizado na época normal de exames. Na época de recurso poderá ser repetido o teste.
   * [E] **Série de Exercícios em Javascript**
-  * [P] **Trabalho prático** com três partes, realizado em grupos de 3 alunos e uma discussão final. A discussão final irá definir a classificação individual de cada elemento do grupo.
+  * [P] **Trabalho prático** com três partes, realizado em grupos de 3 alunos e uma discussão final. As discussões irão definir a classificação individual de cada elemento do grupo.
 
 **Para ser aprovado na disciplina, o aluno deverá verificar todas as condições seguintes**:
 
