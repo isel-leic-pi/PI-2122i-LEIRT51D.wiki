@@ -40,8 +40,6 @@
 
 ---
 
----
-
 - Análise das características da linguagem de programação Javascript como: dinâmica, funcional, untyped, e interpretada.
 
 - Scopes:
