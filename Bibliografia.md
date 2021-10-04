@@ -5,6 +5,7 @@
   * [Node.js 8 the Right Way Practical, Server-Side JavaScript That Scales](https://pragprog.com/book/jwnode2/node-js-8-the-right-way) - Livro
   * [Documentação online](https://nodejs.org/en/docs/)
 * A arquitectura da Web, HTTP
+  * [Proposta original](https://www.w3.org/History/1989/proposal.html) de *Tim Berners-Lee*
   * [Architecture of the World Wide Web, Volume One](https://www.w3.org/TR/webarch/)
   * Hypertext Transfer Protocol -- HTTP/1.1, [RFC 2616](https://www.w3.org/Protocols/rfc2616/rfc2616.html).
  
