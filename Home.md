@@ -2,7 +2,6 @@
 
 ## Páginas da Unidade Curricular
 
-* [Notícias](Notícias)
 * [Sumários](Sumários)
 * [Avaliação](Avaliação)
 * [Trabalho Prático](TrabalhoPrático)
