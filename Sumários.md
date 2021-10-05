@@ -34,8 +34,6 @@
   - Cliente: HTML, CSS, JavaScript
   - Servidor: **Node.js**, PHP, Java, .NET, C/C++, etc.
 - Evolução histórica de PI e crescendo da importância do Javascript. 
-- Evolução da tecnologia de servidor até ao **Node.Js**.
-- Standard de uma linguagem de script. **ECMA – 262**
 - Evolução histórica do Javascript desde o seu aparecimento em 1995 com o objetivo inicial de uma linguagem de scripting para o browser, até à versão EcmaScript 6
 
 ---
@@ -47,7 +45,7 @@
   - `var` - scope da função onde é declarada. Recomendação de **NÃO** usar.
 - Sistema de tipos EcmaScript edição 6: `Object` e **Primitivos** (todos os outros que não são `Object`)
 - Tipos Primitivos: `Undefined`, `Null`, `Boolean`, `Number`, `String`.
-- operador `typeof` e `instanceof`
+- operador `typeof` 
 - Objetos
   - Um **objeto** em JavaScript é um contentor de pares nome-valor!
   - **Objeto Literal**: `{ prop1: valor1, prop: valor2, …}`
