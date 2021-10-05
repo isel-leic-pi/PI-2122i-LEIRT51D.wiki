@@ -3,7 +3,7 @@
 ## Páginas da Unidade Curricular
 
 * [Sumários](Sumários)
-* [Avaliação](Avaliação)
+* [Avaliação](https://github.com/isel-leic-ipw/IPW-2022i-LEIC31N/wiki/Avaliação)
 * [Trabalho Prático](TrabalhoPrático)
 * [Bibliografia](Bibliografia)
 * Moodle (o acesso a estas páginas requer autenticação com a conta do ISEL)
