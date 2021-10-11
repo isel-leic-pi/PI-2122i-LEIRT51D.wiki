@@ -1,5 +1,6 @@
 - [Aula 01 - Apresentação](#aula-01---apresentação)
 - [Aula 02 - Enquadramento da UC de PI. Linguagem JavaScript](#aula-02---enquadramento-da-uc-de-pi-linguagem-javascript)
+- [Aula 03 - Linguagem JavaScript: Funções](#aula-03---linguagem-javascript-funções)
 ---
 
 # Aula 01 - Apresentação
@@ -66,5 +67,16 @@
   - Não são tipificados, logo são heterogéneos.
   - Os elementos são obtidos por uma chave numérica, ou em string, tal como para as outras propriedades
   - A principal diferença para os objetos é que têm uma propriedade length.
+---
+
+# Aula 03 - Linguagem JavaScript: Funções
+
+- As funções são declaradas como literais que criam um valor função. 2 formas (existe uma 3ª forma):
+  - função sem nome - definição de função - e.g. `function () {}` (função anónima)
+  - função com nome - declaração de função - e.g. `function foo()` {}
+- Uma função tem uma propriedade `name` que guarda o nome declarado na função.
+- Funções anónimas têm a propriedade `name` igual a _string_ vazia (`""`).
+- O número de argumentos, não tem que coincidir com o número de parâmetros
+
 ---
 
