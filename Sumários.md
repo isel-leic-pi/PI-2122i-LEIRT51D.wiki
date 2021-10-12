@@ -98,6 +98,10 @@
 
 # Aula 04 - Linguagem JavaScript: Funções e Protótipos
 
+- *Closure* de uma função:
+  - Criado um novo por cada invocação da função
+  - Pode ter um tempo de vida superior à execução dessa chamada à função, se ficarem acessíveis funções criadas nessa chamada
+
 - 3 formas de chamar uma função:
   1. Como uma função -- this igual ao objeto global ou `undefined` (se em modo `strict`)
   2. Como um método -- this igual ao target e.g. `target.methodName()`
