@@ -120,6 +120,9 @@
     - Primeiro procura no objecto uma propriedade com o nome igual
     - Caso não encontre, então procura no prototype uma propriedade com esse nome
 prototype chain
+  - A maioria das funções par manipulação de _arrays_ estão no seu prototype. Exemplos de utilização: `filter`, `foreach`, `push`, `pop`, `map`
+
+  - É possível acrescentar ou alterar comportamento a um "tipo" através do seu *prototype*.
 - Modo `strict`
 
 ---
