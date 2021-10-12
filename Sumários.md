@@ -1,6 +1,7 @@
 - [Aula 01 - Apresentação](#aula-01---apresentação)
 - [Aula 02 - Enquadramento da UC de PI. Linguagem JavaScript](#aula-02---enquadramento-da-uc-de-pi-linguagem-javascript)
 - [Aula 03 - Linguagem JavaScript: Funções](#aula-03---linguagem-javascript-funções)
+- [Aula 04 - Linguagem JavaScript: Funções e Protótipos](#aula-04---linguagem-javascript-funções-protótipos)
 ---
 
 # Aula 01 - Apresentação
@@ -94,3 +95,33 @@
 [Eloquent Javascript - Capitulo 3](https://eloquentjavascript.net/03_functions.html)
 
 ---
+
+# Aula 04 - Linguagem JavaScript: Funções e Protótipos
+
+- 3 formas de chamar uma função:
+  1. Como uma função -- this igual ao objeto global ou `undefined` (se em modo `strict`)
+  2. Como um método -- this igual ao target e.g. `target.methodName()`
+  3. Como construtor -- this igual ao objeto criado e.g. `new funcName()`
+
+- Função Construtora - Chamada realizada com o operador prefixo `new`
+  - O operador `new` altera o significado do `this` que refere o objecto criado;
+  - O construtor retorna implicitamente o novo objecto (`this`) a não ser que haja retorno explícito;
+
+- _Prototypes_
+  - O protótipo tem a semântica do padrão de desenho Prototype
+  - O protótipo serve de “modelo” à criação de novos objectos
+  - Cada objecto tem uma propriedade implícita que refere o seu protótipo.
+  - Exemplos de actualização do `prototype` e reflexo nos objectos com esse `prototype`
+  - _Properties Lookup_ (**o objecto tem precedência sobre o protótipo**)
+    - Primeiro procura no objecto uma propriedade com o nome igual
+    - Caso não encontre, então procura no prototype uma propriedade com esse nome
+prototype chain
+  - Sobreposição de propriedades e comportamento do _prototype chain_
+- Modo `strict`
+
+---
+
+**Recursos**
+
+- [Eloquent Java Script - Capítulo 6](https://eloquentjavascript.net/06_object.html)
+- [strict mode](http://devdocs.io/javascript/strict_mode)
