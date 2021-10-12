@@ -87,6 +87,7 @@
 - Uma função tem uma propriedade `name` que guarda o nome declarado na função.
 - Funções anónimas têm a propriedade `name` igual a _string_ vazia (`""`).
 - O número de argumentos, não tem que coincidir com o número de parâmetros
+- _Arrow Functions_
 
 ---
 
