@@ -116,7 +116,6 @@
     - Primeiro procura no objecto uma propriedade com o nome igual
     - Caso não encontre, então procura no prototype uma propriedade com esse nome
 prototype chain
-  - Sobreposição de propriedades e comportamento do _prototype chain_
 - Modo `strict`
 
 ---
