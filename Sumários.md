@@ -1,7 +1,7 @@
 - [Aula 01 - Apresentação](#aula-01---apresentação)
 - [Aula 02 - Enquadramento da UC de PI. Linguagem JavaScript](#aula-02---enquadramento-da-uc-de-pi-linguagem-javascript)
 - [Aula 03 - Linguagem JavaScript: Funções](#aula-03---linguagem-javascript-funções)
-- [Aula 04 - Linguagem JavaScript: Funções e Protótipos](#aula-04---linguagem-javascript-funções-protótipos)
+- [Aula 04 - Linguagem JavaScript: Funções e _Prototypes_](#aula-04---linguagem-javascript-funções-e-prototypes)
 ---
 
 # Aula 01 - Apresentação
@@ -96,7 +96,7 @@
 
 ---
 
-# Aula 04 - Linguagem JavaScript: Funções e Protótipos
+# Aula 04 - Linguagem JavaScript: Funções e _Prototypes_
 
 - *Closure* de uma função:
   - Criado um novo por cada invocação da função
