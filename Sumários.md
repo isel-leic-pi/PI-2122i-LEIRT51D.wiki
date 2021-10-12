@@ -68,6 +68,13 @@
   - Os elementos são obtidos por uma chave numérica, ou em string, tal como para as outras propriedades
   - A principal diferença para os objetos é que têm uma propriedade length.
 ---
+## Recursos
+
+[Eloquent Javascript - Capitulo 1](https://eloquentjavascript.net/01_values.html)
+
+[Eloquent Javascript - Capitulo 2](https://eloquentjavascript.net/02_program_structure.html)
+
+---
 
 # Aula 03 - Linguagem JavaScript: Funções
 
@@ -80,3 +87,8 @@
 
 ---
 
+## Recursos
+
+[Eloquent Javascript - Capitulo 3](https://eloquentjavascript.net/03_functions.html)
+
+---
