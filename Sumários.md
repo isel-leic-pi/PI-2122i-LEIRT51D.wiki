@@ -102,11 +102,6 @@
   - Criado um novo por cada invocação da função
   - Pode ter um tempo de vida superior à execução dessa chamada à função, se ficarem acessíveis funções criadas nessa chamada
 
-- 3 formas de chamar uma função:
-  1. Como uma função -- this igual ao objeto global ou `undefined` (se em modo `strict`)
-  2. Como um método -- this igual ao target e.g. `target.methodName()`
-  3. Como construtor -- this igual ao objeto criado e.g. `new funcName()`
-
 - Função Construtora - Chamada realizada com o operador prefixo `new`
   - O operador `new` altera o significado do `this` que refere o objecto criado;
   - O construtor retorna implicitamente o novo objecto (`this`) a não ser que haja retorno explícito;
