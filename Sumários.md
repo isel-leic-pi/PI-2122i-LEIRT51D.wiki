@@ -96,7 +96,7 @@
 
 ---
 
-# Aula 04 - Linguagem JavaScript: Funções e _Prototypes_
+# Aula 04 - Linguagem JavaScript: Funções
 
 - *Closure* de uma função:
   - Criado um novo por cada invocação da função
@@ -106,23 +106,12 @@
   - O operador `new` altera o significado do `this` que refere o objecto criado;
   - O construtor retorna implicitamente o novo objecto (`this`) a não ser que haja retorno explícito;
 
-- _Prototypes_
-  - O protótipo tem a semântica do padrão de desenho Prototype
-  - O protótipo serve de “modelo” à criação de novos objectos
-  - Cada objecto tem uma propriedade implícita que refere o seu protótipo.
-  - Exemplos de actualização do `prototype` e reflexo nos objectos com esse `prototype`
-  - _Properties Lookup_ (**o objecto tem precedência sobre o protótipo**)
-    - Primeiro procura no objecto uma propriedade com o nome igual
-    - Caso não encontre, então procura no prototype uma propriedade com esse nome
-prototype chain
-  - A maioria das funções par manipulação de _arrays_ estão no seu prototype. Exemplos de utilização: `filter`, `foreach`, `push`, `pop`, `map`
-
-  - É possível acrescentar ou alterar comportamento a um "tipo" através do seu *prototype*.
 - Modo `strict`
 
 ---
 
 **Recursos**
 
-- [Eloquent Java Script - Capítulo 6](https://eloquentjavascript.net/06_object.html)
+- [Eloquent Javascript - Capitulo 3](https://eloquentjavascript.net/03_functions.html)
+- [Eloquent Javascript - Capitulo 5](https://eloquentjavascript.net/05_higher_order.html)
 - [strict mode](http://devdocs.io/javascript/strict_mode)
