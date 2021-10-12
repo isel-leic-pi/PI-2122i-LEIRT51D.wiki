@@ -74,6 +74,8 @@
 
 [Eloquent Javascript - Capitulo 2](https://eloquentjavascript.net/02_program_structure.html)
 
+[Eloquent Javascript - Capitulo 2](https://eloquentjavascript.net/04_data.html)
+
 ---
 
 # Aula 03 - Linguagem JavaScript: Funções
