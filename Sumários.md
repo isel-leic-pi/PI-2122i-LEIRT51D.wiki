@@ -107,6 +107,8 @@
   - O operador `new` altera o significado do `this` que refere o objecto criado;
   - O construtor retorna implicitamente o novo objecto (`this`) a não ser que haja retorno explícito;
 
+- Higher-Order Functions
+
 - Modo `strict`
 
 ---
