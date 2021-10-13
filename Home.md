@@ -7,8 +7,8 @@
 * [Trabalho Prático](TrabalhoPrático)
 * [Bibliografia](Bibliografia)
 * Moodle (o acesso a estas páginas requer autenticação com a conta do ISEL)
-  * [Página da [Unidade curricular de PI](https://2122moodle.isel.pt/course/view.php?id]
-  * Página da turma [LEIRT51D](https://2122moodle.isel.pt/course/view.php?id=)]
+  * [Página da Unidade curricular de PI](https://2122moodle.isel.pt/course/view.php?id=4809)
+  * Página da turma [LEIRT51D](https://2122moodle.isel.pt/course/view.php?id=4810]
 * Slack
   * No nome de utilizador, usar primeiro e último nome seguido da turma, entre parênteses (e.g. "Filipe Freitas (leirt51d)").
   * [*Workspace* da Unidade Curricular](https://join.slack.com/t/iselleicipwpi-2122-1/shared_invite/zt-wl91bg3p-O6IWVMx7vnZsd0zlhonaLg)
