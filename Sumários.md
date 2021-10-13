@@ -107,6 +107,16 @@
   - O operador `new` altera o significado do `this` que refere o objecto criado;
   - O construtor retorna implicitamente o novo objecto (`this`) a não ser que haja retorno explícito;
 
+- _Prototypes_
+  - O protótipo tem a semântica do padrão de desenho Prototype
+  - O protótipo serve de “modelo” à criação de novos objectos
+  - Cada objecto tem uma propriedade implícita que refere o seu protótipo.
+  - Exemplos de actualização do `prototype` e reflexo nos objectos com esse `prototype`
+  - _Properties Lookup_ (**o objecto tem precedência sobre o protótipo**)
+    - Primeiro procura no objecto uma propriedade com o nome igual
+    - Caso não encontre, então procura no prototype uma propriedade com esse nome
+prototype chain
+
 - Higher-Order Functions
 
 - Modo `strict`
