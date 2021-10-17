@@ -12,7 +12,7 @@
 * Slack
   * No nome de utilizador, usar primeiro e último nome seguido da turma, entre parênteses (e.g. "Filipe Freitas (leirt51d)").
   * [*Workspace* da Unidade Curricular](https://join.slack.com/t/iselleicipwpi-2122-1/shared_invite/zt-wl91bg3p-O6IWVMx7vnZsd0zlhonaLg)
-  * *Channel* da turma pi-leirt-51d
+  * *Channel* da turma [#pi-leirt-51d](https://join.slack.com/share/enQtMjU5ODkxMzY5MDgwNy1mMDNjMTQ1NjY1Y2ZiNzc0NzFmYTBjNTA5M2M0OWM0NmRkYzA3Y2Q2ODVjNDc2YmMwMGUyY2M2NGJkNzVkMTYy)
 
 ## Docente
 
