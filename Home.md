@@ -3,8 +3,8 @@
 ## Páginas da Unidade Curricular
 
 * [Sumários](Sumários)
-* [Avaliação em Inglês](https://github.com/isel-leic-ipw/IPW-2022i-LEIC31N/wiki/Evaluation)
-* [Trabalho Prático (em Inglês)](TrabalhoPrático)
+* [Avaliação](https://github.com/isel-leic-ipw/IPW-2022i-LEIC31N/wiki/Evaluation)
+* [Trabalho Prático](TrabalhoPrático)
 * [Bibliografia](Bibliografia)
 * Moodle (o acesso a estas páginas requer autenticação com a conta do ISEL)
   * [Página da Unidade curricular de PI](https://2122moodle.isel.pt/course/view.php?id=4809)
