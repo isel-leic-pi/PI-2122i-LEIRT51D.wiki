@@ -146,14 +146,14 @@ prototype chain
 
 - Testes unitários com a framework Jest
 
+---
+
 - **Event Loop** para executar **operações** (na forma de **callbacks**) quando um **evento** ocorre.
 - _Felix Geisendörfer_: “everything runs in parallel except your code.”
 - Os **callbacks NÃO são interrompidos por outros callbacks**, nem correm em paralelo com outros callbacks.
 - Do ponto de vista da linguagem JavaScript o Node.js oferece um ambiente _single-threaded_.
 - Todas as operações de I/O do Node.js podem ser executadas em paralelo e.g. ler ficheiros; pedidos HTTP,….
 - As operações de I/O usam técnicas **non-blocking**.
-
----
 
 Distinção entre os modelos:
 
