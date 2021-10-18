@@ -131,8 +131,6 @@ prototype chain
 
 # Aula 05 - Testes Únitários com Jest; Node.js: Introdução 
 
-- Revisão de Higher-Order-Functions - parâmetros 
-
 - Node.js:  Google's **V8 JavaScript engine** + **event loop** + **low-level I/O API**;
 
 - Node Package Manager (`npm`)
