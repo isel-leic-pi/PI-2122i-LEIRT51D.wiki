@@ -128,3 +128,47 @@ prototype chain
 - [Eloquent Javascript - Capitulo 3](https://eloquentjavascript.net/03_functions.html)
 - [Eloquent Javascript - Capitulo 5](https://eloquentjavascript.net/05_higher_order.html)
 - [strict mode](http://devdocs.io/javascript/strict_mode)
+
+# Aula 05 - Testes Únitários com Jest; Node.js: Introdução 
+
+- Revisão de Higher-Order-Functions - parâmetros 
+
+- Node.js:  Google's **V8 JavaScript engine** + **event loop** + **low-level I/O API**;
+
+- Node Package Manager (`npm`)
+  - É constituído por 3 componentes:
+    - [website](https://npmjs.com/)
+    - [Command Line Interface (CLI)](https://docs.npmjs.com/cli/npm)
+    - [Registry](https://docs.npmjs.com/misc/registry)
+  - npm CLI
+    - `npm init` -y - Cria um ficheiro package.json
+    - `npm install jest --save-dev` - instala `jest` como dependência de desenvolvimento.
+
+- Testes unitários com a framework Jest
+
+- **Event Loop** para executar **operações** (na forma de **callbacks**) quando um **evento** ocorre.
+- _Felix Geisendörfer_: “everything runs in parallel except your code.”
+- Os **callbacks NÃO são interrompidos por outros callbacks**, nem correm em paralelo com outros callbacks.
+- Do ponto de vista da linguagem JavaScript o Node.js oferece um ambiente _single-threaded_.
+- Todas as operações de I/O do Node.js podem ser executadas em paralelo e.g. ler ficheiros; pedidos HTTP,….
+- As operações de I/O usam técnicas **non-blocking**.
+
+---
+
+Distinção entre os modelos:
+
+- single-threaded com IO bloqueante
+- _multi-threaded_
+- single-threaded com IO não-bloqueante assíncrono
+
+Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
+
+- Esquematização num diagrama de sequência que evidencia a diferença entre o modelo de chamada síncrono vs assíncrono.
+- Exemplo de bloqueio da thread principal Node.js
+- _callback_ `(err, data) => {...}`
+  
+---
+
+- Leitura e escrita em ficheiros usando callbacks
+
+---
