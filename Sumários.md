@@ -170,6 +170,9 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - Leitura e escrita em ficheiros usando callbacks
 
 ---
+**Recursos**
+ - [Jest](https://jestjs.io/docs/getting-started)
+
 
 # Aula 06 - Promises; Introdução ao protocolo HTTP
 
