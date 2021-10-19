@@ -170,3 +170,66 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - Leitura e escrita em ficheiros usando callbacks
 
 ---
+
+# Aula 06 - Promises; Introdução ao protocolo HTTP
+
+- Modelos assíncronos:
+  1. _callback_ `(err, data) => {...}` -- `err` e `data` traduzem os 2 casos de _sucesso_ ou _falha_.
+  2. `Promise` é um objecto que encapsula os dois possíveis resultados: _sucesso_ ou _falha_
+  3. `async` / `await` -- semelhante ao idioma síncrono.
+
+- Exemplo de leitura dum ficheiro
+  - Modo assíncrono com callback
+  - Modo assíncrono com `Promise`
+
+- Uma `Promise` pode:
+  - ser concluída com sucesso (`resolved`) ou falha (`rejected`)
+  - adicionar um callback a cada caso através de `.then()` ou `.catch()`
+  - ter um dos 3 estados: `pending`, `resolved`, ou  `rejected`
+
+- Interface de `Promise`
+  - Função construtora: `new Promise( /* executor */ function(resolve, reject) { ... } )`
+  - Criação de uma Promise resolvida: `Promise.resolve`
+  - Criação de uma Promise rejeitada: `Promise.reject`
+  - Criação de uma Promise que se resolve quando todas as promises passadas como argumento estiverem resolvidas: `Promise.all()` ret
+
+---
+
+- URI (Uniform Resource Identifier) - Identificador único de um recurso
+  - URN (Uniform Resource Name) - Identifica o recurso por nome
+  - URL ( Uniform Resource Locator) - Identifica o recurso indicando a forma de acesso e a sua localização
+
+- URL
+  - Sintaxe:
+
+  ``` url
+
+  URL = scheme:[//[userinfo@]host[:port]]path[?query][#fragment]
+
+  ```
+
+---
+
+- HTTP (_Hypertext Transfer Protocol_)
+  - Características do HTTP:
+    - nível aplicacional
+    - **_stateless_**
+    - pedido-resposta
+    - o protocolo subjacente deve suportar entrega fiável – e.g. TCP.
+
+- Demonstração de pedidos GET e resposta HTTP;
+
+- Gamas de códigos de estado HTTP:
+  - 1xx - Resposta informativa
+    - Mais relevantes: 100
+  - 2xx - Sucesso
+    - Mais relevantes: 200 e 201
+  - 3xx - Redirecionamento
+    - Mais relevantes: 301 e 302
+  - 4xx - Erro de cliente
+    - Mais relevantes: 400, 403 e 404
+  - 500 - Erro no servidor
+    - 500, 502 e 504
+
+- Pedidos HTTP GET usando Promises 
+  - npm install node-fetch@2.6.2
