@@ -143,7 +143,9 @@ prototype chain
     - `npm install jest --save-dev` - instala `jest` como dependência de desenvolvimento.
 
 - Testes unitários com a framework Jest
-
+  - Executar testes
+     - "scripts": { "test": "jest"} no ficheiro package.json
+     - npm run test
 ---
 
 - **Event Loop** para executar **operações** (na forma de **callbacks**) quando um **evento** ocorre.
