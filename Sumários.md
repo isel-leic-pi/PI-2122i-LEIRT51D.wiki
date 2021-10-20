@@ -2,6 +2,7 @@
 - [Aula 02 - Enquadramento da UC de PI. Linguagem JavaScript](#aula-02---enquadramento-da-uc-de-pi-linguagem-javascript)
 - [Aula 03 - Linguagem JavaScript: Funções](#aula-03---linguagem-javascript-funções)
 - [Aula 04 - Linguagem JavaScript: Funções Continuação](#aula-04---linguagem-javascript-funções-continuação)
+- [Aula 05 - Testes Unitários com Jest; Node.js: Introdução](#Aula-05---Testes-Unitários-com-Jest;-Node.js:-Introdução)
 
 ---
 
