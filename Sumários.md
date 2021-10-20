@@ -184,14 +184,16 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   2. `Promise` é um objecto que encapsula os dois possíveis resultados: _sucesso_ ou _falha_
   3. `async` / `await` -- semelhante ao idioma síncrono.
 
-- Exemplo de leitura dum ficheiro
-  - Modo assíncrono com callback
-  - Modo assíncrono com `Promise`
-
 - Uma `Promise` pode:
   - ser concluída com sucesso (`resolved`) ou falha (`rejected`)
   - adicionar um callback a cada caso através de `.then()` ou `.catch()`
   - ter um dos 3 estados: `pending`, `resolved`, ou  `rejected`
+
+- Exemplo de leitura dum ficheiro
+  - Modo assíncrono com callback
+  - Modo assíncrono com `Promise`
+
+
 
 ---
 
