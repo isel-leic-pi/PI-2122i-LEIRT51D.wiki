@@ -2,8 +2,8 @@
 - [Aula 02 - Enquadramento da UC de PI. Linguagem JavaScript](#aula-02---enquadramento-da-uc-de-pi-linguagem-javascript)
 - [Aula 03 - Linguagem JavaScript: Funções](#aula-03---linguagem-javascript-funções)
 - [Aula 04 - Linguagem JavaScript: Funções Continuação](#aula-04---linguagem-javascript-funções-continuação)
-- [Aula 05 - Testes Unitários com Jest. Node.js: Introdução](#Aula-05---Testes-Unitários-com-Jest-Nodejs-Introdução)
-- [Aula 06 - Promises; Introdução ao protocolo HTTP]()
+- [Aula 05 - Testes Unitários com Jest. Node.js: Introdução](#aula-05---testes-unitários-com-jest-nodejs-introdução)
+- [Aula 06 - Promises; Introdução ao protocolo HTTP](#aula-06---promises-introdução-ao-protocolo-HTTP)
 
 ---
 
@@ -132,7 +132,7 @@ prototype chain
 - [Eloquent Javascript - Capitulo 5](https://eloquentjavascript.net/05_higher_order.html)
 - [strict mode](http://devdocs.io/javascript/strict_mode)
 
-# Aula 05 Testes Unitários com Jest. Node.js Introdução
+# Aula 05 - Testes Unitários com Jest. Node.js: Introdução
 
 - Node.js:  Google's **V8 JavaScript engine** + **event loop** + **low-level I/O API**;
 
