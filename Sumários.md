@@ -192,12 +192,6 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   - adicionar um callback a cada caso através de `.then()` ou `.catch()`
   - ter um dos 3 estados: `pending`, `resolved`, ou  `rejected`
 
-- Interface de `Promise`
-  - Função construtora: `new Promise( /* executor */ function(resolve, reject) { ... } )`
-  - Criação de uma Promise resolvida: `Promise.resolve`
-  - Criação de uma Promise rejeitada: `Promise.reject`
-  - Criação de uma Promise que se resolve quando todas as promises passadas como argumento estiverem resolvidas: `Promise.all()` ret
-
 ---
 
 - URI (Uniform Resource Identifier) - Identificador único de um recurso
