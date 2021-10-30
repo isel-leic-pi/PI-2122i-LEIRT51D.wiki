@@ -241,6 +241,8 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - Pedidos HTTP GET usando Promises 
   - npm install node-fetch@2.6.2
 
+---
+
 # Aula 07 - Promises
 
 - Revisões
@@ -254,9 +256,18 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   - Criação de uma Promise rejeitada: `Promise.reject`
   - Criação de uma Promise que se resolve quando todas as promises passadas como argumento estiverem resolvidas: `Promise.all()`
 
+---
+
+**Recursos**
+
+- [Promise](https://devdocs.io/javascript-promise/)
+- [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+  - Capítulo 7
+    - Simplifying Code Flows with Promises
 
 # Aula 08 - Async/Await - Aula Prática
 
   - `async` / `await` -- construção da linguagem que permite ter uma chamada assíncrona, escrita num idioma semelhante ao síncrono.
   - O código que fica a seguir a um `await` é executado na continuação da Promise
   - `await`só pode ser chamado em funções `async`
+
