@@ -262,8 +262,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - [Promise](https://devdocs.io/javascript-promise/)
 - [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
-  - Capítulo 7
-    - Simplifying Code Flows with Promises
+  - Capítulo 7 - Simplifying Code Flows with Promises
 
 # Aula 08 - Async/Await - Aula Prática
 
