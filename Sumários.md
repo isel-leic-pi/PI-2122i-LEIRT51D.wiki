@@ -348,6 +348,8 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 ---
 
+ElasticSearch Web API
+
 - ElasticSearch - _schema-free_ + RESTful + NoSQL
 - ElasticSearch - Armazena e indexa documentos JSON via HTTP
 - _run_: `> elasticsearch`
