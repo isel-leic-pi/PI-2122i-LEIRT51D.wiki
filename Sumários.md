@@ -270,3 +270,112 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   - O código que fica a seguir a um `await` é executado na continuação da Promise
   - `await`só pode ser chamado em funções `async`
 
+# Aula 09 - World Wide Web, URIs, Protocolo HTTP (Continuação)
+
+- _World Wide Web_
+  - Perspetiva Histórica
+  - Princípios da _World Wide Web_
+    - Identificação - URI
+    - Interação - HTTP
+    - Formatos - HTML, Json, Texto, etc.
+
+- Revisão sobre URIs
+
+- HTTP (_Hypertext Transfer Protocol_)
+  - Características do HTTP:
+    - nível aplicacional
+    - **_stateless_**
+    - pedido-resposta
+    - o protocolo subjacente deve suportar entrega fiável – e.g. TCP.
+  - Sintaxe de um pedido HTTP:
+    `<Request Line>\r\n`
+    `[<HeaderFields>\r\n]+`
+    `\r\n`
+    - `Request Line: <RequestMethod> <Uri> <HttpVersion>`
+      - RequestMethod: 'GET´| ´POST` | `PUT` | `DELETE`, ...
+      - Uri: Uri absoluto para o recurso ou apenas a componente da _path_ e seguintes
+      - HTTP/1.1
+    - HeaderFields: Pares `<Name>: <Value>`
+      - Headers pedido: _Host_, _Accept_, Cookie, etc
+      - Headers resposta: _Server_, _Set-Cookie_, _Cache-Control_
+      - Headers entidade (podem ser usados nos pedidos e respostas): _Content-Type_, _Content-Length_, _Content_Encoding_
+    - Corpo da pedido (aka. *body* or *payload*), caso exista
+
+- Sintaxe de uma resposta HTTP:
+  - `Response Line: <HttpVersion> <StatusCode> <StatusMessage>`
+  - `[<HeaderFields>\r\n]+`
+  - Corpo da resposta (aka. *body* or *payload*), caso exista
+
+- Pedidos e resposta HTTP via _telnet_:
+  
+``` http
+    > set crlf
+    > open www.isel.pt 80
+    > uma vez crlf 
+    > GET / HTTP/1.1
+    > Host: www.isel.pt
+    > duas vezes crlf
+
+    HTTP/1.1 303 See Other
+    Content-Type: text/html; charset=UTF-8
+    Location: https://www.isel.pt/
+    Server: Microsoft-IIS/8.5
+    Date: Mon, 01 Nov 2021 17:48:58 GMT
+    Content-Length: 143
+
+    <head><title>Document Moved</title></head>
+    <body><h1>Object Moved</h1>This document may be found <a HREF="https://www.isel.pt/">here</a></body>
+```
+
+- Demonstração de pedidos e resposta HTTP via _curl_, _browser_ e Postman;
+
+- Semântica do métodos HTTP 
+  - GET - Obtenção de uma representação do recurso identificado pelo Uri do pedido
+  - PUT - Criação ou atualização (total) de um recurso identificado pelo Uri do pedido
+    - Permite criar o recurso quando o seu URI é conhecido antes de este existir
+  - DELETE - Remoção de um recurso identificado pelo Uri do pedido
+  - POST - Adição de um recurso como subordinado do recurso identificado pelo Uri do pedido
+    - Forma de criar um recurso quando o URI deste não é conhecido antes de este existir
+
+- Classificação dos métodos HTTP e conteúdo do *body*:
+
+|Método   | Seguro   | Idempotente  | Body     |
+|---------|----------|--------------|----------|
+| GET     |    v     |   v          |          |
+| PUT     |          |   v          |    v     |
+| DELETE  |          |   v          |          |
+| POST    |          |              |    v     |
+
+---
+
+- ElasticSearch - _schema-free_ + RESTful + NoSQL
+- ElasticSearch - Armazena e indexa documentos JSON via HTTP
+- _run_: `> elasticsearch`
+- RESTFull API
+- Elastic - Recursos = Documentos JSON
+- Documentos JSON URI = `elastic host``/``indice``/``type`
+   - `curl http://localhost:9200/_cat/indices` -- listar índices
+   - `curl http://localhost:9200/_all` -- detalhes de todos os índice
+   - `curl http://localhost:9200/books` -- detalhes de um índice, e.g. `books`
+   - `curl http://localhost:9200/books/_search` -- listar documentos de um índice, e.g. `books`
+   - `curl http://localhost:9200/books/_doc/b01` -- detalhes de um documento com `_id` = `b01`
+- Manipular: 
+  - `curl -X PUT http://localhost:9200/books` -- Criar um índice, e.g. `books`
+  - `curl -X DELETE http://localhost:9200/books` -- Apagar índice
+  - `curl -X DELETE http://localhost:9200/books/_doc/b01` -- Apagar o documento com `_id` = `b01`
+  - `curl -X POST` versus `PUT` para criar um documento.
+
+```curl
+> curl -X PUT --data '{ "name" : "Filipe" }' -H "Content-Type: application/json" http://localhost:9200/books/_doc/b01
+> curl -X POST --data '{ "name" : "Joao" }' -H "Content-Type: application/json" http://localhost:9200/books/_doc
+```
+
+---
+
+**Recursos**
+
+- [Information Management: A Proposal](https://www.w3.org/History/1989/proposal.html)
+- [Architecture of the World Wide Web, Volume One](https://www.w3.org/TR/webarch/)
+- [URI Schemes @ IANA](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)
+- [HTTP Status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
+- [Getting started with Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html)
