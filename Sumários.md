@@ -1,15 +1,3 @@
-- [Aula 01 - Apresentação](#aula-01---apresentação)
-- [Aula 02 - Enquadramento da UC de PI. Linguagem JavaScript](#aula-02---enquadramento-da-uc-de-pi-linguagem-javascript)
-- [Aula 03 - Linguagem JavaScript: Funções](#aula-03---linguagem-javascript-funções)
-- [Aula 04 - Linguagem JavaScript: Funções Continuação](#aula-04---linguagem-javascript-funções-continuação)
-- [Aula 05 - Testes Unitários com Jest. Node.js: Introdução](#aula-05---testes-unitários-com-jest-nodejs-introdução)
-- [Aula 06 - Promises; Introdução ao protocolo HTTP](#aula-06---promises-introdução-ao-protocolo-HTTP)
-- [Aula 07 - Promises](#aula-07---Promises)
-- [Aula 08 - Async/Await - Aula Prática](#aula-08---asyncawait---aula-prática)
-
-
----
-
 # Aula 01 - Apresentação
 
 - Apresentação da disciplina de Programação na Internet -- PI
@@ -346,6 +334,12 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 | DELETE  |          |   v          |          |
 | POST    |          |              |    v     |
 
+- Headers
+  - Accept
+  - Content-type - text/html, text/plain, application/json, etc.
+  - Content-Length
+  - Authorizaton
+  - etc.
 ---
 
 ElasticSearch Web API
@@ -394,11 +388,12 @@ ElasticSearch Web API
       - Método HTTP
       - _path_
       - _handler_ - função que é invocada quando há um pedido para a rota registada
+ 
   - Passagem de parâmetros/dados por:
     - _route parameters_
     - query-string
     - corpo do pedido
-  
+
   - Acesso ao corpo do pedido HTTP `req.body`
     - É necessário um _middleware_ para cada `content-type`
     - _Built-in middlewares_
@@ -406,4 +401,126 @@ ElasticSearch Web API
       - `express.json` - _parsing_ de _payloads_ JSON
       - `express.urlencoded` - _parsing_ de _URL-encoded payloads_
     - Para outros *content types* são necessários *middlewares* externos
+
+**Recursos**
+
+- [Express](https://expressjs.com)
+
+# Aula 11 - Desenho e implementação duma Web API 
+
+- Desenho e documentação duma Web API para gestão de tarefas
+- Swagger
+- Divisão nos módulos
+  - server.js
+  - tasks-web-api.js
+  - tasks-services.js
+  - tasks-db-mem.js
+- Implementação em memória - tasks-db-mem.js
+
+
+
+# Aula 12 - Aula prática
+
+
+
+# Aula 13 - Continuação da implementação da Web API
+
+- Tratamento de erros
+- Introdução de utilizadores
+- Token Authentication
+- Testes Unitários com Promises
+
+
+
+# Aula 14 - Aula prática
+
+
+
+# Aula 15 - ElasticSearch
+
+- Revisão sobre ElasticSearch
+- Implementação do módulo tasks-db.js
+
+
+
+# Aula 16 - Linguagem HTML
+
+- _Hypertext Markup Language (HTML)_
+  - Define a estrutura e significado (semântica) dos documentos
+  - Elementos, marcas (_Tags_) e Atributos
+  - Nós de texto
+  - Estrutura obrigatória de um Documento HTML:
+    - `<!DOCTYPE html>`
+    - `<html>`
+    - `<body>`
+    - `<head>`
+    - `<meta charset="utf-8">`
+  - _self-closing elements_: `<img>`, `<br>`, `<hr>`, etc
+  - Elementos sem qualquer significado semântico. Apenas servem como contentores para aplicar estilo : `<div>` e `<span>`
+  - Criação de _hyperlinks_: `<a href="http://shayhowe.com">Shay</a>`
+
+
+**Recursos**
+
+- [Learn to Code HTML & CSS](https://learn.shayhowe.com/html-css/)
+
+
+# Aula 17 - Handlebars
+
+- npm install hbs
+- Handlebars templates
+  - `view`
+  - `model` 
+  - Instruções de controlo de fluxo na _view handlebars_ : 
+    - `{{#each property-array}} … {{/each}}`
+    - `{{#if }} ...{{else }}`
+  - Integração com Express - ver módulo server.js
+
+- Implementação do módulo tasks-web-ui.js
+
+**Recursos**
+
+[Handlebars](https://github.com/pillarjs/hbs)
+ 
+
+
+# Aula 19 - Continuação da aula anterior
+
+- HTML Forms
+- `express.urlencoded` middleware 
+- Post/Redirect/Get - ver tasks-web-ui.js
+- Testes de integração
+  - supertest - npm install supertest --save-dev
+  - tasks-api.test.js
+- Aula Prática
+
+
+# Aula 20 - Cascading Style Sheets
+
+- `express.static` - serve conteúdos estático
+- _Cascading Style Sheets (CSS)_
+  - Linguagem de apresentação para definir a aparência do conteúdo
+  - CSS: Regra, _Selector_, _Properties_ e _Values_
+  - Sintaxe: `selector { propriedade:valor; ...}`
+  - Seletores simples:
+    - Tipo (elemento): `p`
+    - Classe: `.someClass`
+    - Id: `#someId`
+  - Seletores Combinados
+    - Descendentes: `p span`
+    - Filhos: `p > span`
+- Bootstrap
+- Handlebars - layout.hbs e {{{body}}}
+
+**Recursos**
+
+- [Learn to Code HTML & CSS](https://learn.shayhowe.com/html-css/)
+- [CSS Selectors](https://www.w3schools.com/cssref/css_selectors.asp)
+- [CSS Properties](https://www.w3schools.com/cssref/)
+- [Bootstrap](https://getbootstrap.com/docs/4.3/getting-started/introduction/)
+
+---
+
+
+
 
