@@ -2,6 +2,7 @@
 
 ## Páginas da Unidade Curricular
 
+* Aulas ZOOM - https://videoconf-colibri.zoom.us/j/89815479120?pwd=NmpGNkYzcU01c0hwZWdHVFRnemF3QT09 
 * [Sumários](Sumários)
 * [Avaliação](https://github.com/isel-leic-ipw/IPW-2022i-LEIC31N/wiki/Evaluation)
 * [Trabalho Prático](TrabalhoPrático)
