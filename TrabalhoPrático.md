@@ -23,9 +23,7 @@
 
 ---
 
-## [Assignment 2](https://github.com/isel-leic-ipw/IPW-2022i-LEIC31N/wiki/IPW_IP-2122-1-A2)
+## [Assignment 4](https://github.com/isel-leic-ipw/IPW-2022i-LEIC31N/wiki/IPW_IP-2122-1-A4)
 
-* **Due date**: 08/12/2021 - 23h59m
-* **Delivery mode**: Create a tag named <u>**BORGA-P1**</u> in the group repository.
-
----
+* **Due date**: 29/01/2022 - 23h59m
+* **Delivery mode**: Create a tag named <u>**BORGA-P3**</u> in the group repository.
