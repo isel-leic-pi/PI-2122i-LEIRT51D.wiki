@@ -334,6 +334,12 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 | DELETE  |          |   v          |          |
 | POST    |          |              |    v     |
 
+- Seguro
+  __Request methods are considered “safe” if their defined semantics are essentially read-only; i.e., the client does not request, and does not expect, any state change on the origin server as a result of applying a safe method to a target resource.__
+
+- Idempotente
+  __A request method is considered “idempotent” if the intended effect on the server of multiple identical requests with that method is the same as the effect for a single such request.__
+
 - Headers
   - Accept
   - Content-type - text/html, text/plain, application/json, etc.
