@@ -529,6 +529,86 @@ ElasticSearch Web API
 
 ---
 
+# Aula 21 - Express Middlewares, Cookies e Estado de sessão
+
+- _Middlewares_
+    - São funções que têm acesso ao objeto `Request` (`req`) e `Response` (`res`) e a função `next`, no cíclo de atendimento de um pedido HTTP.
+    - função com o descritor `(req, resp, next) => void`
+    - Podem realizar as seguintes tarefas:
+      - Executar código
+      - Alterar os objetos `Request` e `Response`
+      - Terminar o pedido (enviando a resposta)
+      - Invocar o _middleware_ seguinte
+
+- _Cookies_
+   - Request header `Cookie`
+   - Response header `Set-Cookie`
+   - Atributos: `Expire`, `path`, etc.
+   - Módulo `cookie-parser`
+   - Exemplo de utilização de cookies - cesto de compras
+
+- Módulo _expressSession_
+   - Exemplo de utilização com o cesto de compras
+
+
+# Aula 21 - Módulo Passport
+
+- Passport middlewares
+   - `passport.initialize()`
+   - `passport.session()`
+
+- Functions
+  - login and logout
+  - serialize and deserialize
+
+- Exemplo de uso do passport
+
+# Aula 22 - JavaScript no browser. Document Object Model
+
+- Document Object Model (DOM)
+  - Define a estrutura lógica, forma de acesso e manipulação de documentos.
+  - Obter elementos. `document`: 
+    - `document::getElementById()`, `document::querySelector()` e `document::querySelectorAll()`
+  - `document.body`
+  - Propriedade DOM de manipulação de elementos: 
+    - `innerHtml` -- `String` com conteúdo HTML dos elementos descendentes
+    - `innerText` -- `String` com apenas com o texto (sem HTML) dos elementos descendentes
+ 
+    - Eventos DOM
+
+    ```javascript
+        interface EventTarget: Node {
+            void  addEventListener(String type, EventListener listener);
+        }
+    ```
+
+- Fetch API
+  - Interface assíncrona baseada em Promises para obter recursos da rede
+  - Disponível em todos os web browsers (atuais), através da função global `fetch()` presente no objeto global
+  - Utilização básica:
+
+  ```javascript
+  fetch('http://localhost:8080/tasks')
+    .then(function(response) {
+      return response.json();
+    })
+    .then(function(tasks) {
+      console.log(JSON.stringify(tasks));
+    });
+  ```
+
+- Exemplos na aplicação de tarefas
+  - Remoção duma tarefa 
+  - Alterar uma tarefa
+
+**Recursos**
+
+- [Introduction](https://devdocs.io/dom/document_object_model/introduction)
+- [DOM Events](https://devdocs.io/dom/document_object_model/events)
+
+
+---
+
 
 
 
