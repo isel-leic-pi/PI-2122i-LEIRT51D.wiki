@@ -344,7 +344,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - Headers
   - Accept
-  - Content-type - text/html, text/plain, application/json, etc.
+  - Content-type - text/html, text/plain, application/json, application/x-www-form-urlencoded, etc.
   - Content-Length
   - Authorizaton
   - etc.
