@@ -495,12 +495,13 @@ ElasticSearch Web API
 # Aula 19 - Continuação da aula anterior
 
 - HTML Forms
-- `express.urlencoded` middleware 
-- Post/Redirect/Get - ver tasks-web-ui.js
-- Testes de integração
-  - supertest - npm install supertest --save-dev
-  - tasks-api.test.js
-- Aula Prática
+ - Content-Type: application/x-www-form-urlencoded
+ - `express.urlencoded` middleware 
+ - Post/Redirect/Get - ver tasks-web-ui.js
+ - Testes de integração
+   - supertest - npm install supertest --save-dev
+   - tasks-api.test.js
+ - Aula Prática
 
 
 # Aula 20 - Cascading Style Sheets
